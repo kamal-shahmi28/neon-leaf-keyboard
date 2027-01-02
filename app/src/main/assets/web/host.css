@@ -1,0 +1,10 @@
+
+html.host,html.host body{background:transparent!important;height:100vh!important;min-height:0!important}
+html.host body{display:flex!important;flex-direction:column;justify-content:flex-end;padding-top:0!important;overflow:hidden}
+html.host #kb{flex:none}
+html.host #sh{transition:opacity .16s ease,bottom .18s ease}
+html.host #sh.shw{opacity:0}
+html.host #sh #sq:focus,html.host #sh #dw:focus{outline:2px solid var(--ax,#43ff62);outline-offset:1px}
+html.host #out{position:fixed!important;left:-9999px;top:0;width:300px;height:60px;min-height:0!important;margin:0!important;flex:none!important;opacity:0;pointer-events:none}
+html.setup #kb,html.setup #out{display:none!important}
+html.setup,html.setup body{background:#04120a!important}
